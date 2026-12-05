@@ -1,4 +1,5 @@
 import { Settings } from 'lucide-react';
+import { WorkspaceSettingsForm } from './components/WorkspaceSettingsForm';
 
 export function App() {
   return (
@@ -21,9 +22,7 @@ export function App() {
           <p className="mt-1 text-sm text-slate-400">
             Configure your workspace identity, webhook delivery, and audit retention policy.
           </p>
-          <div className="mt-6 rounded-lg border border-dashed border-slate-700 p-8 text-center text-sm text-slate-400">
-            Settings form not yet implemented.
-          </div>
+          <WorkspaceSettingsForm />
         </div>
       </main>
     </div>
